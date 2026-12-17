@@ -7,3 +7,5 @@ database: sqlite
 description: 'throwaway: team platform T2 callee (orders), delete me'
 frontend: none
 kind: web
+
+#copier updated
